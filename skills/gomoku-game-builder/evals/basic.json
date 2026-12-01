@@ -1,0 +1,12 @@
+[
+  {"query": "帮我写个五子棋小游戏，俩人轮流下那种", "should_trigger": true},
+  {"query": "做个网页版的五子棋，能分出输赢就行", "should_trigger": true},
+  {"query": "生成一个 HTML 五子棋，我想在浏览器里玩", "should_trigger": true},
+  {"query": "写个五子棋页面放到 gomoku.html，要能悔棋", "should_trigger": true},
+  {"query": "来一个 15×15 棋盘的双人五子棋网页", "should_trigger": true},
+  {"query": "写个五子棋人机对战，AI 至少三档难度", "should_trigger": false},
+  {"query": "做一个能联网对战的五子棋，两台手机对战", "should_trigger": false},
+  {"query": "给我做一个网页围棋对弈页面", "should_trigger": false},
+  {"query": "五子棋有什么必胜开局策略？讲讲原理", "should_trigger": false},
+  {"query": "把五子棋做成微信小游戏发上线", "should_trigger": false}
+]

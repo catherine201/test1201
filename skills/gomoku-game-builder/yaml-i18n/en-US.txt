@@ -1,0 +1,2 @@
+skill.display_name=Gomoku Game Builder
+skill.description=Generate a two-player Gomoku game playable directly in the browser, delivered as a single-file HTML (inline CSS/JS, standard 15x15 board, with five-in-a-row detection, restart and undo). Use when the user wants a Gomoku game or a board-game web page; not for AI opponent play, online multiplayer, or native app development.
